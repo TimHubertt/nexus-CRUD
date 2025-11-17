@@ -2,6 +2,8 @@ Nexus – Employee Management System
 
 A corporate-grade full-stack application built using **Spring Boot (Backend)** and **React (Frontend)**, designed to demonstrate robust **CRUD operations**, clean UI, reusable components, and modern development practices.
 
+It also has a wide range of UI components which can be explored.
+
 This project is part of a professional full-stack demonstration and showcases real-world architecture, validation, API communication, and UI/UX structure.
 
 ---
