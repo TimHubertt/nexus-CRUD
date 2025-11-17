@@ -1,0 +1,101 @@
+/* ─────────────────────────────── */
+/* SIDEBAR BASE                    */
+/* ─────────────────────────────── */
+.sidebar-wrapper {
+  width: 250px;
+  position: fixed;
+  top: 75px;
+  left: 0;
+  height: calc(100vh - 75px);
+  background: #fff;
+  border-right: 1px solid #ddd;
+  transform: translateX(-250px);
+  transition: transform 0.3s ease;
+  z-index: 900;
+}
+
+/* When sidebar is open */
+.sidebar-wrapper.open {
+  transform: translateX(0);
+}
+
+/* ─────────────────────────────── */
+/* DESKTOP BEHAVIOR                */
+/* ─────────────────────────────── */
+@media (min-width: 992px) {
+  /* Desktop: Sidebar always visible if open */
+  .sidebar-wrapper {
+    transform: translateX(0);
+    box-shadow: #333333 1px 0px 4px -2px;
+  }
+
+  .sidebar-wrapper.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-wrapper:not(.open) {
+    transform: translateX(-250px);
+  }
+
+    /* Main content shifting */
+  .main-content {
+    transition: margin-left 0.3s ease;
+  }
+
+  /* Desktop: shift content */
+  .main-content.shifted {
+    margin-left: 250px;
+  }
+
+  /* Desktop: shift navbar */
+  .navbar.shifted {
+    margin-left: 0px ;
+  }
+}
+
+
+
+
+/* ─────────────────────────────── */
+/* SUBMENU                         */
+/* ─────────────────────────────── */
+.submenu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+  margin-left: 12px;
+}
+
+.submenu-open {
+  max-height: 500px;
+}
+
+/* Links */
+.nav-link-custom {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-link-custom:hover {
+  color: #007bff;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+/* Submenu item hover effect */
+.submenu-link {
+  display: block;
+  padding: 6px 10px;
+  border-radius: 5px;
+  transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.submenu-link:hover {
+  background: #f0f4ff;      /* subtle blue background */
+  color: #4e54c8 !important; /* your theme color */
+  padding-left: 14px;         /* smooth slide */
+}

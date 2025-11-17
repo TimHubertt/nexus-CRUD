@@ -1,0 +1,38 @@
+# Java / Spring
+**/target/
+*.class
+*.jar
+*.war
+*.iml
+.vscode/
+.idea/
+.settings/
+*.log
+*.db
+*.h2.db
+*.keystore
+
+# Maven & Gradle caches (local)
+.mvn/
+.gradle/
+build/
+
+# node / frontend
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files
+*.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
