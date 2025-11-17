@@ -2,7 +2,7 @@
 
 Fullstack demo: Spring Boot backend + React frontend.
 Folders:
-- `jala-backend/`
+- `jala/`
 - `magnus-frontend/`
 
 Run locally: see /docs or instructions below.
